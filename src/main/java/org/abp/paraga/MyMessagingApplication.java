@@ -33,6 +33,7 @@ public class MyMessagingApplication {
         return message.withPayload(message.getPayload().toUpperCase());
     }
 
+
     /**
      * Consume the uppercase channel (in-memory) and print the messages.
      **/
